@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* CONTENEDOR */
+.container {
+  width: 400px;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(to right, #4a6cf7, #3b5be0);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+  border-radius: 6px 6px 0 0;
+}
+
+/* CAJAS */
+.form-box {
+  background: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* TITULO */
+.form-box h2 {
+  margin-bottom: 15px;
+}
+
+/* LABELS */
+label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 20px;
+  border: none;
+  background: #e9e9e9;
+}
+
+/* BOTÓN */
+.btn-primary {
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  background: #4a6cf7;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #3b5be0;
+}
+/* BOTÓN PRINCIPAL */
+button.btn-primary {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: #4a6cf7;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button.btn-primary:hover {
+  background: #3b5be0;
+}
+
+/* BOTÓN LINK (CREAR CUENTA) */
+.btn-secondary {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 25px;
+  background: #4a6cf7;
+  color: white;
+  text-decoration: none;
+}
